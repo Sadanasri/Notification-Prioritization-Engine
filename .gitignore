@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Databases
+*.db
+!notifications_sample.db # Keep sample if any, otherwise exclude all .db
+
+# IDEs
+.vscode/
+.idea/

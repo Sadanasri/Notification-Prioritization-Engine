@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+fuzzywuzzy
+python-Levenshtein
+pytest
+httpx
